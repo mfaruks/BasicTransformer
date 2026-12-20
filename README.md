@@ -53,8 +53,8 @@ Default configuration:
 Clone the repository:
 
 ```bash
-git clone https://github.com/<username>/<repository>.git
-cd <repository>
+git clone https://github.com/mfaruks/BasicTransformer.git
+cd BasicTransformer
 ```
 
 Create a virtual environment (optional):
